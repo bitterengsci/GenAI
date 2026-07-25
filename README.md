@@ -1,0 +1,2 @@
+# GenAI
+Prepare GenAI Interview~
